@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cahier des charges — Portfolio BakeliTech</title>
+    <style>
+        :root {
+            --primary: #175cd3;
+            --primary-dark: #0f3e91;
+            --accent: #f7b731;
+            --text: #1f2937;
+            --muted: #667085;
+            --line: #dbe3ef;
+            --surface: #f5f8fc;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: #edf2f7;
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        .page {
+            max-width: 980px;
+            margin: 32px auto;
+            background: white;
+            padding: 48px 56px;
+            box-shadow: 0 10px 30px rgba(31, 41, 55, 0.12);
+        }
+
+        header {
+            border-bottom: 4px solid var(--primary);
+            margin-bottom: 28px;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--primary-dark);
+            font-size: 34px;
+            margin: 8px 0;
+        }
+
+        h2 {
+            color: var(--primary-dark);
+            border-left: 5px solid var(--accent);
+            padding-left: 12px;
+            margin-top: 32px;
+        }
+
+        h3 { color: var(--primary); }
+
+        .eyebrow {
+            color: var(--muted);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .meta,
+        .team {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 16px 18px;
+        }
+
+        ul { padding-left: 22px; }
+        li { margin: 5px 0; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th, td {
+            border: 1px solid var(--line);
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background: var(--primary);
+            color: white;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #eaf2ff;
+            color: var(--primary-dark);
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .priority { font-weight: bold; }
+
+        footer {
+            margin-top: 40px;
+            border-top: 1px solid var(--line);
+            padding-top: 16px;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            .page { margin: 0; padding: 28px 20px; }
+            .meta, .team { grid-template-columns: 1fr; }
+            table { font-size: 14px; }
+        }
+
+        @media print {
+            body { background: white; }
+            .page { max-width: none; margin: 0; box-shadow: none; padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <header>
+            <div class="eyebrow">Document de projet</div>
+            <h1>Cahier des charges — Portfolio numérique</h1>
+            <p><strong>Projet :</strong> Création d'un portfolio professionnel présentant deux profils, leurs compétences et leurs réalisations.</p>
+        </header>
+
+        <section>
+            <h2>1. Présentation du projet</h2>
+            <p>
+                Dans le cadre de notre formation à BakeliTech, nous réalisons en groupe de deux personnes
+                un portfolio web moderne. Il devra présenter notre identité, nos parcours, nos compétences,
+                nos projets et nos coordonnées de manière professionnelle.
+            </p>
+
+            <div class="meta">
+                <div class="card"><strong>Type de projet</strong><br>Site web portfolio</div>
+                <div class="card"><strong>Équipe</strong><br>2 étudiants</div>
+                <div class="card"><strong>Durée</strong><br>À compléter selon le calendrier du groupe</div>
+                <div class="card"><strong>Livrable final</strong><br>Site responsive et documentation du projet</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>2. Membres et répartition des tâches</h2>
+            <div class="team">
+                <div class="card">
+                    <h3>Membre 1 — [Nom à compléter]</h3>
+                    <ul>
+                        <li>Chef de projet / coordination</li>
+                        <li>Conception de la structure générale</li>
+                        <li>Développement de l'en-tête et de la section À propos</li>
+                        <li>Tests et optimisation</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Membre 2 — [Nom à compléter]</h3>
+                    <ul>
+                        <li>Responsable du design</li>
+                        <li>Création de la feuille de styles</li>
+                        <li>Développement des projets et du formulaire</li>
+                        <li>Documentation et présentation finale</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>3. Objectifs</h2>
+            <ul>
+                <li>Valoriser les compétences et les profils des deux membres.</li>
+                <li>Présenter des projets personnels ou réalisés en formation.</li>
+                <li>Offrir une navigation simple, rapide et adaptée à tous les écrans.</li>
+                <li>Permettre à un recruteur ou visiteur de contacter facilement le groupe.</li>
+                <li>Mettre en pratique le travail collaboratif, HTML, CSS et JavaScript.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Public cible</h2>
+            <p>
+                Recruteurs, formateurs, professionnels de l'informatique, partenaires et toute personne
+                souhaitant découvrir les profils et les réalisations des membres du groupe.
+            </p>
+        </section>
+
+        <section>
+            <h2>5. Cibles fonctionnelles</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fonctionnalité</th>
+                        <th>Description</th>
+                        <th>Priorité</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Accueil</td>
+                        <td>Présentation brève du groupe, titre professionnel et boutons d'action.</td>
+                        <td><span class="tag">Obligatoire</span></td>
+                    </tr>
+                    <tr>
+                        <td>À propos</td>
+                        <td>Biographie, parcours, objectifs professionnels et centres d'intérêt.</td>
+                        <td><span class="tag">Obligatoire</span></td>
+                    </tr>
+                    <tr>
+                        <td>Compétences</td>
+                        <td>Affichage des compétences techniques et des outils maîtrisés.</td>
+                        <td><span class="tag">Obligatoire</span></td>
+                    </tr>
+                    <tr>
+                        <td>Projets</td>
+                        <td>Présenter au moins quatre projets avec images, technologies et liens.</td>
+                        <td><span class="tag">Obligatoire</span></td>
+                    </tr>
+                    <tr>
+                        <td>Profils individuels</td>
+                        <td>Une section dédiée à chaque membre avec ses informations personnelles.</td>
+                        <td><span class="tag">Obligatoire</span></td>
+                    </tr>
+                    <tr>
+                        <td>Contact</td>
+                        <td>Email, réseaux professionnels et formulaire de prise de contact.</td>
+                        <td><span class="tag">Obligatoire</span></td>
+                    </tr>
+                    <tr>
+                        <td>Mode clair/sombre</td>
+                        <td>Permettre à l'utilisateur de choisir un thème d'affichage.</td>
+                        <td><span class="tag">Optionnel</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>6. Contraintes techniques</h2>
+            <ul>
+                <li>HTML5 pour la structure, CSS3 pour le style et JavaScript pour les interactions.</li>
+                <li>Responsive : adaptation aux ordinateurs, tablettes et téléphones.</li>
+                <li>Code organisé dans des fichiers séparés : HTML, CSS et JavaScript.</li>
+                <li>Navigation sans erreur et temps de chargement réduit.</li>
+                <li>Images optimisées et contenu respectant les droits d'auteur.</li>
+                <li>Compatibilité avec les principaux navigateurs modernes.</li>
+                <li>Utiliser Git/GitHub pour suivre les contributions de chaque membre.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>7. Exigences graphiques</h2>
+            <ul>
+                <li>Design professionnel, moderne et cohérent avec l'image du groupe.</li>
+                <li>Une palette de couleurs principale avec deux couleurs complémentaires.</li>
+                <li>Typographie lisible, avec une hiérarchie claire des titres.</li>
+                <li>Boutons, cartes et liens facilement identifiables.</li>
+                <li>Animations simples, discrètes et accessibles.</li>
+                <li>Favicon et nom de page personnalisés.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>8. Structure du site</h2>
+            <ol>
+                <li>En-tête avec menu de navigation</li>
+                <li>Section accueil</li>
+                <li>Section à propos</li>
+                <li>Section compétences</li>
+                <li>Section projets</li>
+                <li>Section profils du groupe</li>
+                <li>Section contact</li>
+                <li>Pied de page avec liens et droits réservés</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>9. Planning prévisionnel</h2>
+            <table>
+                <thead>
+                    <tr><th>Phase</th><th>Description</th><th>Durée indicative</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Analyse</td><td>Choix du thème, des contenus et répartition des tâches.</td><td>1 jour</td></tr>
+                    <tr><td>Maquette</td><td>Création de la structure visuelle sur papier ou avec un outil.</td><td>1 à 2 jours</td></tr>
+                    <tr><td>Développement</td><td>Création des pages, des styles et des interactions.</td><td>4 à 6 jours</td></tr>
+                    <tr><td>Tests</td><td>Correction des erreurs et vérification sur plusieurs écrans.</td><td>1 à 2 jours</td></tr>
+                    <tr><td>Finalisation</td><td>Mise en ligne, documentation et préparation de la soutenance.</td><td>1 jour</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>10. Critères de validation</h2>
+            <ul>
+                <li>Le site s'affiche correctement sur mobile, tablette et ordinateur.</li>
+                <li>Les sections demandées sont toutes présentes et complètes.</li>
+                <li>Les liens, boutons et formulaires fonctionnent.</li>
+                <li>Le code est lisible, structuré et sans erreurs majeures.</li>
+                <li>Les deux membres ont contribué aux fichiers et à la présentation.</li>
+                <li>Le portfolio est accessible en ligne ou via les fichiers du projet.</li>
+                <li>La présentation finale explique clairement le contenu et les choix réalisés.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>11. Livrables attendus</h2>
+            <ul>
+                <li>Code source du portfolio.</li>
+                <li>Liens des dépôts GitHub des membres.</li>
+                <li>Liens vers les projets hébergés, si applicable.</li>
+                <li>Captures d'écran du résultat.</li>
+                <li>Cahier des charges complété.</li>
+                <li>Présentation orale ou support de soutenance.</li>
+            </ul>
+        </section>
+
+        <footer>
+            Cahier des charges — Groupe de 2 étudiants — BakeliTech
+        </footer>
+    </main>
+</body>
+</html>
